@@ -13,4 +13,12 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+-->Cytometry In R
+
+Location: Belo Horizonte, MG/ Brasil
+
+My Favorite Fluorophore/Metal-Isotope: PE-FIRE 810
+
+Previous Coding Experience: NO
+
+What I Hope to Get From This Course: Learn how to analyze fcs faster and in a different way/ maybe learn how to start coding
